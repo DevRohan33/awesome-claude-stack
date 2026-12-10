@@ -129,6 +129,7 @@ claude mcp add <name> -- npx -y <package>
 |------|------|--------------|------|
 | **Claude SEO** | `SKILL` | Full audit in one command: technical checks, content, schema, local SEO and AI search visibility. | [`AgriciDaniel/claude-seo`](https://github.com/AgriciDaniel/claude-seo) |
 | **GEO-SEO** | `SKILL` | Optimises your site to get cited by ChatGPT, Perplexity and AI Overviews, plus classic SEO checks. | [`zubair-trabzada/geo-seo-claude`](https://github.com/zubair-trabzada/geo-seo-claude) |
+| **Akii SEO & AI Search Optimizer** | `PLUGIN` | Audits technical SEO, generates schema and checks AI search readiness in Claude Code. | [`akii-technologies-ltd/akii-seo-ai-search-optimizer`](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) |
 | **Claude Blog** | `SKILL` | Plans, writes and scores blog posts for search before you publish. | [`AgriciDaniel/claude-blog`](https://github.com/AgriciDaniel/claude-blog) |
 | **SEO Skill** | `SKILL` | Focused skill for finding keyword and content opportunities fast. | [`iannuttall/seo`](https://github.com/iannuttall/seo) |
 | **SE Ranking Skills** | `SKILL` | Live keyword, backlink and competitor data inside Claude. | [`seranking/seo-skills`](https://github.com/seranking/seo-skills) |
