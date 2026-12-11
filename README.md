@@ -143,6 +143,7 @@ claude mcp add <name> -- npx -y <package>
 | **AI Marketing** | `SKILL` | Marketing audits, strategy and campaign planning commands. | [`zubair-trabzada/ai-marketing-claude`](https://github.com/zubair-trabzada/ai-marketing-claude) |
 | **AI Marketing Skills** | `SKILL` | A growth agency's playbooks packaged as skills. | [`ericosiu/ai-marketing-skills`](https://github.com/ericosiu/ai-marketing-skills) |
 | **Social Media Skills** | `SKILL` | The skill set behind 350k+ followers — reels, YouTube, analytics, newsletter. | [`charlie947/social-media-skills`](https://github.com/charlie947/social-media-skills) |
+| **Lead Scorer** | `PLUGIN` | Connects market research, content planning, outreach and deal tracking to Claude. | [`nymphar-ai/lead-scorer-plugin`](https://github.com/nymphar-ai/lead-scorer-plugin) |
 | **Viral Content** | `SKILL` | Hooks and script fixes grounded in 200k viral videos. | [`vyralcontent/content-skills`](https://github.com/vyralcontent/content-skills) |
 
 ### Data, ads & distribution
