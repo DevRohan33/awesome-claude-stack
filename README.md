@@ -116,6 +116,7 @@ claude mcp add <name> -- npx -y <package>
 | **Official Plugins** | `PLUGIN` | Anthropic's own plugin directory — the safe place to start browsing. | [`anthropics/claude-plugins-official`](https://github.com/anthropics/claude-plugins-official) |
 | **Get Shit Done** | `TOOL` | Turns a rough idea into specs and ordered tasks, then works through them. | [`gsd-build/get-shit-done`](https://github.com/gsd-build/get-shit-done) |
 | **Graphify** | `SKILL` | Turns a folder of notes, docs or code into a knowledge graph you can question. | [`safishamsi/graphify`](https://github.com/safishamsi/graphify) |
+| **/call-me** | `MCP` | Let your agent call their human: it rings or texts your phone when it needs a decision. | [`radres/call-me`](https://github.com/radres/call-me) |
 
 ---
 
