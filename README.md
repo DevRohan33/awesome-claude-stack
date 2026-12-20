@@ -158,6 +158,7 @@ claude mcp add <name> -- npx -y <package>
 | **Firecrawl MCP** | `MCP` | Turns any website into clean, AI-ready text. Scrape a page or crawl a whole site. | [`firecrawl/firecrawl-mcp-server`](https://github.com/firecrawl/firecrawl-mcp-server) |
 | **Resend MCP** | `MCP` | Sends email through Resend, straight from a chat or workflow. | [`resend/mcp-send-email`](https://github.com/resend/mcp-send-email) |
 | **Postiz** | `TOOL` | Schedules posts everywhere from one place. | [`gitroomhq/postiz-app`](https://github.com/gitroomhq/postiz-app) |
+| **TokPortal** | `MCP` | Schedule posts and track results on human-managed TikTok and Instagram accounts. | [`tokportal/tokportal-mcp`](https://github.com/tokportal/tokportal-mcp) |
 
 ---
 
